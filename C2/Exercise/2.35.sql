@@ -1,0 +1,1 @@
+the count function counts all the number of rows while sum adds up all the value of a column

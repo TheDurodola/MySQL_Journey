@@ -1,0 +1,3 @@
+SELECT AVG(TOTAL) as AVGTotal
+
+FROM SALE
